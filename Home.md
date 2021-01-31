@@ -1,8 +1,6 @@
 Welcome to the BreakTime wiki!
 
 
-Please read the README for instructions on how to use the app.
-
 A desktop application to help students manage their time by taking regular breaks and keep themselves stress-free.
 
 This app was built using Electron JS, Electron is an open-source software framework developed and maintained by GitHub.
