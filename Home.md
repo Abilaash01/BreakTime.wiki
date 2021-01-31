@@ -15,7 +15,7 @@ or to verify its version type this command
 
 `node -v`
 
-Copy paste this link on google and download the appropriate files for the specific operating system.
+Copy paste this link on google and download the appropriate node.js files for the specific operating system.
 
 To install electron js in the project file use this command in the terminal.
 
